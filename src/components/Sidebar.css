@@ -1,0 +1,40 @@
+.sidebar {
+  width: 180px;
+  height: 100vh;
+  background: #ffffff;
+  border-left: 2px solid #eee;
+  padding: 20px;
+  position: fixed;
+  right: 0;
+  top: 0;
+  direction: rtl;
+}
+
+.sidebar .title {
+  font-size: 20px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  background: #f7f7f7;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar li:hover {
+  background: #e2e2e2;
+}
+
+.sidebar li.active {
+  background: #007bff;
+  color: white;
+}
